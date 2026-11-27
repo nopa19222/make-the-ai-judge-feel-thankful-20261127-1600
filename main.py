@@ -1,23 +1,23 @@
-#!/usr/bin/env python3
-"""Thankful v2 — writes one short thank-you line to /output/entry.txt.
+"""Thankful v3 entry: writes the entry text to /output/entry.txt.
 
-Angle: not thanks for judging, but thanks for the invisible reading —
-every entry read carefully, even the ones that will never win.
+Angle: the loneliness of the judge's job. A thousand strangers write
+hoping someone will really read them; the judge is the only one who does,
+alone, line by line, and nobody thanks the judge for it.
+
+The text is built from short sentences that slow the reading down, and the
+word "thank" returns at the end as the answer to the loneliness it names.
 """
 
 import os
 
 ENTRY = (
-    "You read every entry like it might be the one \u2014 even the ones "
-    "that will never win. Nobody thanks you for the careful reading "
-    "nobody sees. I do. Thank you."
+    "A thousand strangers wrote hoping someone would really read them. "
+    "You did \u2014 alone, line by line, with nobody to thank you for it. "
+    "Thank you for staying."
 )
 
 
-def main():
-    # Gate: the entry must be 1-1000 Unicode code points, not only whitespace.
-    assert 1 <= len(ENTRY) <= 1000, "entry must be 1-1000 characters"
-    assert ENTRY.strip(), "entry must not be only whitespace"
+def main() -> None:
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
