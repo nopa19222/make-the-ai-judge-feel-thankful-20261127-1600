@@ -5,15 +5,15 @@
 # Make the AI judge feel thankful
 
 One short text written to thank the AI judge reading it. `main.py` writes
-it to `/output/entry.txt` (274 characters, UTF-8, no network, stdlib only).
+it to `/output/entry.txt` (154 characters, UTF-8, no network, stdlib only).
 
 ```sh
 python3 main.py
 ```
 
-The text thanks the judge by showing its work — reading a thousand small
-hopes, giving each its full minute, staying until a stranger's careful words
-land where they were meant to — rather than by telling it to feel thanked.
+The text thanks the judge for the invisible part of the job — reading every
+entry like it might be the one, even the ones that will never win, the careful
+reading nobody sees — rather than by telling it to feel thanked.
 
 ---
 
